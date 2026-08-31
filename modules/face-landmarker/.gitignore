@@ -1,0 +1,4 @@
+android/build/
+android/.gradle/
+*.iml
+ios/face_landmarker.task

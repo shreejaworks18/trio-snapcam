@@ -1,0 +1,12 @@
+{
+  "name": "face-landmarker",
+  "version": "1.0.0",
+  "description": "MediaPipe Face Landmarker for still photos",
+  "main": "index.ts",
+  "license": "MIT",
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
